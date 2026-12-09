@@ -16,7 +16,7 @@ links:
 ---
 
 Grace Akatsu is a PhD student in the Cole Lab through the [Pharmacology and Molecular Medicine Program](https://www.cuanschutz.edu/graduate-programs/pharmacology/home), co-mentored by Casey Greene, PhD.
-They are also part of the [CU Medical Scientist Training Program](https://medschool.cuanschutz.edu/mstp) MD-PhD dual degree program, and completed three years of medical school prior to beginning their PhD work.
+They are also part of the [CU Medical Scientist Training Program](https://medschool.cuanschutz.edu/mstp) MD-PhD dual degree program, and completed three years of medical school prior to beginning their PhD.
 Broadly, Grace's thesis work uses clinically-informed computational analysis of -omics data to understand complex traits and conditions, with the ultimate goal of improving patient care.
 
 Grace graduated from MIT in 2020 with B.Sc.'s in Biology and Theater Arts.
