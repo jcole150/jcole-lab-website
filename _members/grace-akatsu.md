@@ -6,6 +6,7 @@ aliases:
   - Grace Akatsu
 image: images/team/grace_akatsu_headshot.jpg
 role: graduate student
+description: MD-PhD Student
 links:
   orcid: 0000-0003-2411-1592
   home-page: https://github.com/graceakatsu
